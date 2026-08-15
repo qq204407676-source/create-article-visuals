@@ -1,0 +1,183 @@
+{
+  "verified_date": "2026-08-15",
+  "platforms": {
+    "wechat": {
+      "display_name": "微信公众号",
+      "aliases": ["wechat", "微信", "公众号", "微信公众号"],
+      "roles": {
+        "cover": {
+          "width": 900,
+          "height": 383,
+          "format": "JPEG",
+          "allowed_formats": ["JPEG", "PNG", "GIF", "BMP"],
+          "max_bytes": 2097152,
+          "rules": {"size": "official-recommended", "format": "skill-recommended", "max_bytes": "skill-recommended"},
+          "safe_area": {"type": "center-square", "width": 383, "height": 383}
+        },
+        "share": {
+          "width": 500,
+          "height": 500,
+          "format": "JPEG",
+          "allowed_formats": ["JPEG", "PNG", "GIF", "BMP"],
+          "max_bytes": 2097152,
+          "rules": {"size": "official-recommended", "format": "skill-recommended", "max_bytes": "skill-recommended"},
+          "safe_area": {"type": "full"}
+        },
+        "body": {
+          "width": 1080,
+          "height": null,
+          "format": "PNG",
+          "allowed_formats": ["JPEG", "PNG", "GIF"],
+          "max_bytes": 2097152,
+          "rules": {"size": "skill-recommended", "format": "skill-recommended", "max_bytes": "skill-recommended"},
+          "safe_area": {"type": "full"}
+        }
+      }
+    },
+    "woshipm": {
+      "display_name": "人人都是产品经理",
+      "aliases": ["woshipm", "人人都是产品经理", "人人产品经理"],
+      "ascii_upload_names": true,
+      "roles": {
+        "cover": {
+          "width": 1200,
+          "height": 675,
+          "format": "JPEG",
+          "allowed_formats": ["JPEG", "PNG"],
+          "max_bytes": 2097152,
+          "rules": {"size": "experience", "format": "experience", "max_bytes": "skill-recommended"},
+          "safe_area": {"type": "center-percent", "width_percent": 0.8, "height_percent": 0.8}
+        },
+        "body": {
+          "width": 1200,
+          "height": null,
+          "format": "PNG",
+          "allowed_formats": ["JPEG", "PNG"],
+          "max_bytes": 2097152,
+          "rules": {"size": "experience", "format": "experience", "max_bytes": "skill-recommended"},
+          "safe_area": {"type": "full"}
+        }
+      }
+    },
+    "uisdc": {
+      "display_name": "优设",
+      "aliases": ["uisdc", "优设", "优设网"],
+      "roles": {
+        "cover": {
+          "width": 1320,
+          "height": 840,
+          "format": "JPEG",
+          "allowed_formats": ["JPEG"],
+          "max_bytes": 307200,
+          "rules": {"size": "experience", "format": "official-hard", "max_bytes": "official-hard"},
+          "safe_area": {"type": "center-percent", "width_percent": 0.8, "height_percent": 0.8}
+        },
+        "body": {
+          "width": 1500,
+          "height": null,
+          "format": "JPEG",
+          "allowed_formats": ["JPEG"],
+          "max_bytes": 307200,
+          "rules": {"size": "official-hard", "format": "official-hard", "max_bytes": "official-hard"},
+          "safe_area": {"type": "full"}
+        }
+      }
+    },
+    "sspai": {
+      "display_name": "少数派",
+      "aliases": ["sspai", "少数派"],
+      "roles": {
+        "cover": {
+          "width": 1420,
+          "height": 708,
+          "format": "JPEG",
+          "allowed_formats": ["JPEG", "PNG", "GIF"],
+          "max_bytes": 2097152,
+          "rules": {"size": "official-standard", "format": "official-standard", "max_bytes": "official-recommended"},
+          "safe_area": {"type": "center-square", "width": 708, "height": 708}
+        },
+        "body": {
+          "width": 1420,
+          "height": null,
+          "format": "PNG",
+          "allowed_formats": ["JPEG", "PNG", "GIF"],
+          "max_bytes": 2097152,
+          "rules": {"size": "skill-recommended", "format": "official-standard", "max_bytes": "official-recommended"},
+          "safe_area": {"type": "full"}
+        }
+      }
+    },
+    "zhihu": {
+      "display_name": "知乎",
+      "aliases": ["zhihu", "知乎"],
+      "roles": {
+        "cover": {
+          "width": 1380,
+          "height": 560,
+          "format": "JPEG",
+          "allowed_formats": ["JPEG", "PNG"],
+          "max_bytes": null,
+          "rules": {"size": "experience", "format": "experience", "max_bytes": "prepublish-check"},
+          "safe_area": {"type": "center-percent", "width_percent": 0.8, "height_percent": 0.8}
+        },
+        "body": {
+          "width": 1200,
+          "height": null,
+          "format": "PNG",
+          "allowed_formats": ["JPEG", "PNG"],
+          "max_bytes": null,
+          "rules": {"size": "experience", "format": "experience", "max_bytes": "prepublish-check"},
+          "safe_area": {"type": "full"}
+        }
+      }
+    },
+    "csdn": {
+      "display_name": "CSDN",
+      "aliases": ["csdn", "CSDN"],
+      "roles": {
+        "cover": {
+          "width": 1200,
+          "height": 675,
+          "format": "JPEG",
+          "allowed_formats": ["JPEG", "PNG"],
+          "max_bytes": null,
+          "rules": {"size": "experience", "format": "experience", "max_bytes": "prepublish-check"},
+          "safe_area": {"type": "center-percent", "width_percent": 0.8, "height_percent": 0.8}
+        },
+        "body": {
+          "width": 1200,
+          "height": null,
+          "format": "PNG",
+          "allowed_formats": ["JPEG", "PNG", "GIF"],
+          "max_bytes": null,
+          "rules": {"size": "experience", "format": "experience", "max_bytes": "prepublish-check"},
+          "safe_area": {"type": "full"}
+        }
+      }
+    },
+    "juejin": {
+      "display_name": "掘金",
+      "aliases": ["juejin", "掘金", "稀土掘金"],
+      "roles": {
+        "cover": {
+          "width": 1600,
+          "height": 900,
+          "format": "JPEG",
+          "allowed_formats": ["JPEG", "PNG"],
+          "max_bytes": null,
+          "rules": {"size": "experience", "format": "experience", "max_bytes": "prepublish-check"},
+          "safe_area": {"type": "center-percent", "width_percent": 0.75, "height_percent": 0.75}
+        },
+        "body": {
+          "width": 1200,
+          "height": null,
+          "format": "PNG",
+          "allowed_formats": ["JPEG", "PNG", "GIF"],
+          "max_bytes": null,
+          "rules": {"size": "experience", "format": "experience", "max_bytes": "prepublish-check"},
+          "safe_area": {"type": "full"}
+        }
+      }
+    }
+  }
+}

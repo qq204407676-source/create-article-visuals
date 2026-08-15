@@ -1,0 +1,4 @@
+interface:
+  display_name: "多平台文章视觉"
+  short_description: "提供编号风格图库，生成双版本头图和多种正文配图并适配平台"
+  default_prompt: "使用 $create-article-visuals 启动文章视觉制作；即使我只说你好，也先展示编号参考图库，再简洁收集文章、平台和制作范围。"
